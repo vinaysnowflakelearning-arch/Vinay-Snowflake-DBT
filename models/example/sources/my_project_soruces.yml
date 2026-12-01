@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: bronze_soruces                  
+    description: "All project bronze/row tables"
+    database: SNOWFLAKE_LEARNING_DB       
+    schema: vinay         
+    
+    tables:
+      - name: my_first_dbt_model 
+        description: "Test table for learning"
+    
